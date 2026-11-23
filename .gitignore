@@ -3,4 +3,5 @@ lib/
 jasmine-unit-test-generator-*.tgz
 .npmrc
 .DS_Store
+!.env.example
 config.bat
